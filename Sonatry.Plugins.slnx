@@ -1,0 +1,12 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/Sonatry.Providers.OpenAI/Sonatry.Providers.OpenAI.csproj" />
+    <Project Path="src/Sonatry.Providers.OpenAICompatible/Sonatry.Providers.OpenAICompatible.csproj" />
+    <Project Path="src/Sonatry.Analysis.Meetings/Sonatry.Analysis.Meetings.csproj" />
+    <Project Path="src/Sonatry.Text.Llm/Sonatry.Text.Llm.csproj" />
+    <Project Path="src/Sonatry.Text.Rules/Sonatry.Text.Rules.csproj" />
+    <Project Path="src/Sonatry.Notes/Sonatry.Notes.csproj" />
+    <Project Path="src/Sonatry.Automation/Sonatry.Automation.csproj" />
+    <Project Path="src/Sonatry.Composition/Sonatry.Composition.csproj" />
+  </Folder>
+</Solution>

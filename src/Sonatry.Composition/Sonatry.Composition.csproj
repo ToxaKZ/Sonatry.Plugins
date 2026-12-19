@@ -1,0 +1,23 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <ItemGroup>
+    <ProjectReference Include="../../../Sonatry.Net/src/Sonatry.Net.Host/Sonatry.Net.Host.csproj" />
+    <ProjectReference Include="../Sonatry.Notes/Sonatry.Notes.csproj" />
+    <ProjectReference Include="../Sonatry.Automation/Sonatry.Automation.csproj" />
+    <ProjectReference Include="../../../Sonatry.Net/src/Sonatry.Audio.Wav/Sonatry.Audio.Wav.csproj" />
+    <ProjectReference Include="../../../Sonatry.Net/src/Sonatry.Audio.MacOS/Sonatry.Audio.MacOS.csproj" />
+    <ProjectReference Include="../../../Sonatry.Net/src/Sonatry.Audio.Segmentation/Sonatry.Audio.Segmentation.csproj" />
+    <ProjectReference Include="../../../Sonatry.Net/src/Sonatry.Audio.Silero/Sonatry.Audio.Silero.csproj" />
+    <ProjectReference Include="../../../Sonatry.Net/src/Sonatry.Asr.Whisper/Sonatry.Asr.Whisper.csproj" />
+    <ProjectReference Include="../../../Sonatry.Net/src/Sonatry.Asr.Parakeet/Sonatry.Asr.Parakeet.csproj" />
+    <ProjectReference Include="../../../Sonatry.Net/src/Sonatry.Asr.Qwen3/Sonatry.Asr.Qwen3.csproj" />
+    <ProjectReference Include="../../../Sonatry.Net/src/Sonatry.Asr.NemoStreaming/Sonatry.Asr.NemoStreaming.csproj" />
+    <ProjectReference Include="../../../Sonatry.Net/src/Sonatry.Asr.WhisperTransformers/Sonatry.Asr.WhisperTransformers.csproj" />
+    <ProjectReference Include="../../../Sonatry.Net/src/Sonatry.Storage.Sqlite/Sonatry.Storage.Sqlite.csproj" />
+    <ProjectReference Include="../Sonatry.Providers.OpenAICompatible/Sonatry.Providers.OpenAICompatible.csproj" />
+    <ProjectReference Include="../Sonatry.Providers.OpenAI/Sonatry.Providers.OpenAI.csproj" />
+    <ProjectReference Include="../Sonatry.Analysis.Meetings/Sonatry.Analysis.Meetings.csproj" />
+    <ProjectReference Include="../Sonatry.Text.Llm/Sonatry.Text.Llm.csproj" />
+    <ProjectReference Include="../Sonatry.Text.Rules/Sonatry.Text.Rules.csproj" />
+    <ProjectReference Include="../../../Sonatry.Net/src/Sonatry.Audio.Meter/Sonatry.Audio.Meter.csproj" />
+  </ItemGroup>
+</Project>
