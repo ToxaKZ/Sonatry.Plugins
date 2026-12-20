@@ -2,8 +2,11 @@
 
 [Sonatry](https://github.com/ToxaKZ/Sonatry#readme) / [Build from source](#build-from-source) · [Host](https://github.com/ToxaKZ/Sonatry.Net#optional-application-host) · [MIT](LICENSE)
 
-Managed plugins and the standard .NET runtime composition used by Sonatry.Server
-and Sonatry.NoteTaker. The same packages can run inside an embedded .NET host.
+[Server](https://github.com/ToxaKZ/Sonatry.Server) and [NoteTaker](https://github.com/ToxaKZ/Sonatry.NoteTaker)
+use the same [plugin catalog](src/Sonatry.Composition/BuiltInPlugins.cs). It connects
+text processing and Notes to the .NET host. The host runs audio through
+[Sonatry.Core](https://github.com/ToxaKZ/Sonatry.Core) and stores meetings in
+[Sonatry.Data](https://github.com/ToxaKZ/Sonatry.Data).
 
 | Package | Purpose |
 | --- | --- |
